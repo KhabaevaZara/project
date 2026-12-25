@@ -37,4 +37,15 @@ class MainForm(tk.Tk):
         if form.result:
             self.refresh()
 
+    def on_check(self):
+        result = ""
+        for s in self.sections:
+            if s.free < 3:
+                result += f"{s.name}: свободно {s.free}\n"
+
+        if not result:
+            result = "Все секции в порядке"
+
+        messagebox.showinfo("Проверка", result)
+
         

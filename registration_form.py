@@ -27,15 +27,14 @@ class RegistrationForm(tk.Toplevel):
         tk.Button(self, text="Записать", command=self.on_ok).pack(pady=10)
 
 def on_ok(self):
-    name = self.name_entry.get()
-    age = self.age_entry.get()
-    phone = self.phone_entry.get()
+        name = self.name_entry.get()
+        age = self.age_entry.get()
+        phone = self.phone_entry.get()
 
-    if not name or not age or not phone:
-        messagebox.showwarning("Ошибка", "Заполните все поля")
-        return
+        if not name or not age or not phone:
+            messagebox.showwarning("Ошибка", "Заполните все поля")
+            return
 
-    self.section.students.append(f"{name}, {age} лет, {phone}")
-    self.result = True
-    self.destroy()
-
+        self.section.students.append(f"{name}, {age} лет, {phone}")
+        self.result = True
+        self.destroy()
