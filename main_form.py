@@ -12,3 +12,12 @@ class MainForm(tk.Tk):
             Section("Футбол", "Иван", 10),
             Section("Баскетбол", "Петр", 8)
         ]
+        self.listbox = tk.Listbox(self)
+        self.listbox.pack(fill="both", expand=True)
+        self.listbox.bind("<Double-Button-1>", self.on_select)
+
+        tk.Button(self, text="ПРОВЕРКА", command=self.on_check).pack(fill="x")
+        self.refresh()
+
+
+        
