@@ -4,6 +4,7 @@ from section import Section
 from registration_form import RegistrationForm
 
 class MainForm(tk.Tk):
+    
     def __init__ (self):
         super().__init__()
         self.title ("Спортивные секции")
@@ -18,6 +19,11 @@ class MainForm(tk.Tk):
 
         tk.Button(self, text="ПРОВЕРКА", command=self.on_check).pack(fill="x")
         self.refresh()
+
+    def refresh(self):
+        self.listbox.delete(0, tk.END)
+        self.listbox.insert(tk.END, *self.sections)
+
 
 
         
