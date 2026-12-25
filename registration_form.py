@@ -38,3 +38,4 @@ def on_ok(self):
     self.section.students.append(f"{name}, {age} лет, {phone}")
     self.result = True
     self.destroy()
+
